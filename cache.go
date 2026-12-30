@@ -8,22 +8,22 @@ import (
 )
 
 type CacheEntry struct {
-	Title        string    `json:"title"`
-	Author       string    `json:"author"`
-	ISBN         string    `json:"isbn"`
-	Available    bool      `json:"available"`
-	CopiesOwned  int       `json:"copies_owned"`
-	CopiesAvailable int    `json:"copies_available"`
-	Waitlist     int       `json:"waitlist"`
-	MediaID      string    `json:"media_id"`
-	MediaType    string    `json:"media_type"`
-	URL          string    `json:"url"`
-	CheckedAt    time.Time `json:"checked_at"`
+	Title           string    `json:"title"`
+	Author          string    `json:"author"`
+	ISBN            string    `json:"isbn"`
+	Available       bool      `json:"available"`
+	CopiesOwned     int       `json:"copies_owned"`
+	CopiesAvailable int       `json:"copies_available"`
+	Waitlist        int       `json:"waitlist"`
+	MediaID         string    `json:"media_id"`
+	MediaType       string    `json:"media_type"`
+	URL             string    `json:"url"`
+	CheckedAt       time.Time `json:"checked_at"`
 }
 
 type Cache struct {
-	FilePath string                 `json:"-"`
-	Entries  map[string]CacheEntry  `json:"entries"`
+	FilePath string                `json:"-"`
+	Entries  map[string]CacheEntry `json:"entries"`
 }
 
 // GetCachePath determines $XDG_CACHE_HOME/TBRPile/cache.json or fallback.

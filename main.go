@@ -29,9 +29,9 @@ func main() {
 				Usage:   "OverDrive library key/subdomain (e.g., frisco)",
 			},
 			&cli.StringFlag{
-				Name:    "status",
-				Value:   "to-read",
-				Usage:   "StoryGraph read status filter (e.g., to-read)",
+				Name:  "status",
+				Value: "to-read",
+				Usage: "StoryGraph read status filter (e.g., to-read)",
 			},
 			&cli.StringFlag{
 				Name:    "media-type",
@@ -52,9 +52,9 @@ func main() {
 				Usage:   "output file path (optional, defaults to stdout)",
 			},
 			&cli.StringFlag{
-				Name:    "cache",
-				Value:   "",
-				Usage:   "path to local lookup cache file (defaults to $XDG_CACHE_HOME/TBRPile/cache.json)",
+				Name:  "cache",
+				Value: "",
+				Usage: "path to local lookup cache file (defaults to $XDG_CACHE_HOME/TBRPile/cache.json)",
 			},
 			&cli.IntFlag{
 				Name:    "concurrency",
@@ -63,8 +63,8 @@ func main() {
 				Usage:   "max concurrent OverDrive API worker goroutines",
 			},
 			&cli.BoolFlag{
-				Name:    "force",
-				Usage:   "force refresh cache",
+				Name:  "force",
+				Usage: "force refresh cache",
 			},
 		},
 		Action: func(ctx context.Context, cmd *cli.Command) error {

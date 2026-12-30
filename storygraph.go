@@ -9,12 +9,12 @@ import (
 )
 
 type Book struct {
-	Title       string
-	Authors     string
-	ISBN        string
-	Format      string
-	ReadStatus  string
-	DateAdded   string
+	Title      string
+	Authors    string
+	ISBN       string
+	Format     string
+	ReadStatus string
+	DateAdded  string
 }
 
 // LoadBooks reads a StoryGraph CSV export file and filters books by read status.
@@ -26,7 +26,7 @@ func LoadBooks(path string, statusFilter string) ([]Book, error) {
 	defer file.Close()
 
 	reader := csv.NewReader(file)
-	
+
 	// Read header
 	header, err := reader.Read()
 	if err != nil {
